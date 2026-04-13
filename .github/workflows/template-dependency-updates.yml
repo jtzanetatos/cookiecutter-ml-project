@@ -29,7 +29,7 @@ jobs:
         run: python tools/update_dependencies.py
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v8.1.0
+        uses: peter-evans/create-pull-request@v8.1.1
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "chore: update template python dependencies"
