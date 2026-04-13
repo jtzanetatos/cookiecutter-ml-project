@@ -30,7 +30,7 @@ jobs:
 
       - name: Release
         if: steps.cz.outputs.version != ''
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           body_path: body.md
           # Your tag_format is v${version}, but REVISION/version is just "2.2.0"
